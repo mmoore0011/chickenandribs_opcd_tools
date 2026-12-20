@@ -15,7 +15,7 @@ conventions used across all of these repos.
 | Tool | Description |
 |---|---|
 | [BirdFlock](https://github.com/mmoore0011/chickenandribs_birdflock) | Move bird flocks (built-in or your own animated prefabs) along waypoints through your scene |
-| [Lightbulb](https://github.com/mmoore0011/chickenandribsribs_lightbulb) | A simple worked example: make an animation, then fire it with a trigger script |
+| [Lightbulb](https://github.com/mmoore0011/chickenandribs_lightbulb) | A simple worked example: make an animation, then fire it with a trigger script |
 | [meshgapdetector](https://github.com/mmoore0011/chickenandribs_meshgapdetector) | Find and fix your mesh gaps in Blender |
 | [MovingVehicles](https://github.com/mmoore0011/chickenandribs_movingvehicles) | Move vehicles (or any other kind of prefab) on a path through your scene |
 | [MowPoly](https://github.com/mmoore0011/chickenandribs_mow_poly) | Shrink your course file by thinning out terrain far from play, with no gaps and no Blender |
